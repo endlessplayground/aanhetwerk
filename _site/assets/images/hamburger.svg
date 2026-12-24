@@ -52,32 +52,26 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
-    <circle
-       style="fill:#6bd8d1;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round"
-       id="path8"
-       cx="34.395832"
-       cy="7.9375"
-       r="7.9375" />
     <g
        id="g24-2"
-       style="fill:#ffffff;stroke-width:0.921547;filter:url(#filter24-8)"
+       style="fill:#ececec;stroke-width:0.921547;filter:url(#filter24-8)"
        transform="matrix(0.86710926,0,0,0.91910006,-67.891261,-0.26544771)">
       <rect
-         style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         style="opacity:1;fill:#ececec;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
          id="rect23-5"
          width="6.5295224"
          height="1.1815326"
          x="80.371147"
          y="2.3630655" />
       <rect
-         style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         style="opacity:1;fill:#ececec;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
          id="rect23-9-6"
          width="6.5295224"
          height="1.1815326"
          x="80.371147"
          y="4.7358093" />
       <rect
-         style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         style="opacity:1;fill:#ececec;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
          id="rect23-0-6"
          width="6.5295224"
          height="1.1815326"
