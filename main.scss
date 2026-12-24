@@ -1,0 +1,10 @@
+---
+---
+/* Main stylesheet for Aan het werk */
+
+@use "abstracts/variables";
+
+h1 {
+  color: variables.$main-color;
+  font-size: variables.$heading-size;
+}

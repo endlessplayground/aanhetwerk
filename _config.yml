@@ -1,0 +1,10 @@
+title: Aan het werk
+description: "Een persoonlijke website en uitgebreid cv."
+
+baseurl: "/aanhetwerk"
+url: "https://endlessplayground.github.io"
+
+theme: minima
+
+sass:
+  quiet_deps: true
