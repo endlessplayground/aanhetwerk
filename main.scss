@@ -5,6 +5,6 @@
 @use "abstracts/variables";
 
 h1 {
-  color: variables.$main-color;
-  font-size: variables.$heading-size;
+  color: $main-color;
+  font-size: $heading-size;
 }
