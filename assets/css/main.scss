@@ -101,7 +101,7 @@ h1 {
 }
 
 .hamburger {
-  position: fixed;
+  position: fixed !important;
   display: flex;
   width: $hamburger-size;
   height: $hamburger-size;
