@@ -298,7 +298,7 @@ h1 {
 }
 
 .ik-holder {
-  position: absolute;
+  position: fixed;
   top: calc($header-height - 12px);
   left: calc(-20px + 2%);
   width: 100px;
@@ -351,7 +351,7 @@ h1 {
   }
 
 .sollicitatie-mobile-holder {
-  position: absolute;
+  position: fixed;
   top: 31px;
   right: 0;
   z-index: 999999;
