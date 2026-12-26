@@ -2,7 +2,7 @@
 layout: default
 title: Home
 ---
-# Hallo, welkom hier!
+# Hallo, welkom&nbsp;hier!
 
 
 <div class="fraunces">Een charmante <i>kamerplant</i> met lange stengels bedekt met donzig loof. Hij vormt een uitgespreide pol en produceert in de zomer delicate roze bloemen. Deze plant groeit gemakkelijk op een lichte plek met matige watergift, maar zonder direct zonlicht. Weinig eisend, is hij goed geschikt voor beginnende kamerplantliefhebbers. Afhankelijk van het gewenste effect en de beschikbare ruimte, kan hij hangend of in een pot worden gekweekt.</div>
