@@ -32,7 +32,8 @@ p {
 }
 
 h1, h2, h3, h4, h5, h6 {
-font-style: italic;
+  font-style: italic;
+  line-height: 1;
 }
 
 h1 {
@@ -231,7 +232,7 @@ i {
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  width: calc($content-width);
+  width: $content-width;
   z-index: 12;
 }
 
@@ -451,7 +452,7 @@ i {
   }
 
   /* Active link */
-.site-nav a[aria-current="page"]::before {
+.site-nav a[aria-current="page"]::after {
   transform: translateY(-50%) scale(1.18);
   background: rgb(246, 94, 121);
 }
@@ -461,7 +462,6 @@ i {
 
 h1 {
   margin: 0px 50px 24px 50px;
-  line-height: 1;
 }
 
 
